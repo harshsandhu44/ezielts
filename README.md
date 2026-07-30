@@ -5,30 +5,31 @@ Monorepo for [ezieltsonline.com](https://www.ezieltsonline.com) — an IELTS coa
 ## Stack
 
 - **Turborepo** — task orchestration across workspaces
-- **Bun** — package manager and runtime
+- **pnpm** — package manager (workspaces)
 - **Apps:** `apps/web` — Next.js 15 App Router landing page
 
 ## Prerequisites
 
-- [Bun](https://bun.sh) v1.3.10+
+- [Node.js](https://nodejs.org) v20+
+- [pnpm](https://pnpm.io) v11+
 
 ## Getting started
 
 ```bash
-bun install
-bun run dev
+pnpm install
+pnpm run dev
 ```
 
 ## Commands
 
-| Command              | Description                             |
-| -------------------- | --------------------------------------- |
-| `bun run dev`        | Start all apps in dev mode              |
-| `bun run build`      | Build all apps                          |
-| `bun run lint`       | Lint all workspaces                     |
-| `bun run type-check` | Type-check all workspaces               |
-| `bun run format`     | Format TS/TSX/MD/JSON with Prettier     |
-| `bun run clean`      | Remove build artifacts and node_modules |
+| Command               | Description                             |
+| --------------------- | --------------------------------------- |
+| `pnpm run dev`        | Start all apps in dev mode              |
+| `pnpm run build`      | Build all apps                          |
+| `pnpm run lint`       | Lint all workspaces                     |
+| `pnpm run type-check` | Type-check all workspaces               |
+| `pnpm run format`     | Format TS/TSX/MD/JSON with Prettier     |
+| `pnpm run clean`      | Remove build artifacts and node_modules |
 
 ## Structure
 

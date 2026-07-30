@@ -4,30 +4,30 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-All commands use Bun as the package manager.
+All commands use pnpm as the package manager.
 
 **From repo root (Turborepo):**
 
 ```bash
-bun run dev          # Run all apps in dev mode
-bun run build        # Build all apps
-bun run lint         # Lint all apps
-bun run type-check   # Type-check all workspaces
-bun run format       # Prettier format (TS/TSX/MD/JSON)
-bun run clean        # Clean build artifacts + node_modules
+pnpm run dev          # Run all apps in dev mode
+pnpm run build        # Build all apps
+pnpm run lint         # Lint all apps
+pnpm run type-check   # Type-check all workspaces
+pnpm run format       # Prettier format (TS/TSX/MD/JSON)
+pnpm run clean        # Clean build artifacts + node_modules
 ```
 
 **From `apps/web` directly:**
 
 ```bash
-bun run dev          # Next.js dev server
-bun run build        # Next.js production build
-bun run lint         # ESLint
+pnpm run dev          # Next.js dev server
+pnpm run build        # Next.js production build
+pnpm run lint         # ESLint
 ```
 
 ## Architecture
 
-**Monorepo:** Turborepo + Bun workspaces. Currently one app (`apps/web`), `packages/` is empty but reserved for future shared libraries.
+**Monorepo:** Turborepo + pnpm workspaces (`pnpm-workspace.yaml`). Currently one app (`apps/web`), `packages/` is empty but reserved for future shared libraries.
 
 **`apps/web`** — Next.js 15 App Router landing page for ezieltsonline.com (IELTS coaching).
 

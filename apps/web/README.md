@@ -16,15 +16,15 @@ Next.js 15 App Router landing page for [ezieltsonline.com](https://www.ezieltson
 Run from repo root (recommended):
 
 ```bash
-bun run dev
+pnpm run dev
 ```
 
 Or directly from this directory:
 
 ```bash
-bun run dev    # Next.js dev server → http://localhost:3000
-bun run build  # Production build
-bun run lint   # ESLint
+pnpm run dev    # Next.js dev server → http://localhost:3000
+pnpm run build  # Production build
+pnpm run lint   # ESLint
 ```
 
 ## Structure
