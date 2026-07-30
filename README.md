@@ -27,6 +27,7 @@ pnpm run dev
 | `pnpm run dev`        | Start all apps in dev mode              |
 | `pnpm run build`      | Build all apps                          |
 | `pnpm run lint`       | Lint all workspaces                     |
+| `pnpm run test`       | Run tests in all workspaces (Vitest)    |
 | `pnpm run type-check` | Type-check all workspaces               |
 | `pnpm run format`     | Format TS/TSX/MD/JSON with Prettier     |
 | `pnpm run clean`      | Remove build artifacts and node_modules |

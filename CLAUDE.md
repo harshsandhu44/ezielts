@@ -12,6 +12,7 @@ All commands use pnpm as the package manager.
 pnpm run dev          # Run all apps in dev mode
 pnpm run build        # Build all apps
 pnpm run lint         # Lint all apps
+pnpm run test         # Run tests in all workspaces (Vitest)
 pnpm run type-check   # Type-check all workspaces
 pnpm run format       # Prettier format (TS/TSX/MD/JSON)
 pnpm run clean        # Clean build artifacts + node_modules
@@ -23,7 +24,12 @@ pnpm run clean        # Clean build artifacts + node_modules
 pnpm run dev          # Next.js dev server
 pnpm run build        # Next.js production build
 pnpm run lint         # ESLint
+pnpm run test         # Vitest (jsdom + React Testing Library)
+pnpm run type-check   # tsc --noEmit
+pnpm run clean        # Remove .next, .turbo, node_modules, tsbuildinfo
 ```
+
+Tests are co-located with the code they cover (`*.test.tsx`). Vitest config lives in `apps/web/vitest.config.ts` and maps the `@/*` alias.
 
 ## Architecture
 

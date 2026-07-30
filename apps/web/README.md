@@ -10,6 +10,7 @@ Next.js 15 App Router landing page for [ezieltsonline.com](https://www.ezieltson
 - **lucide-react** for icons
 - **Space Grotesk** font via `next/font/google`
 - **Vercel Analytics**
+- **Vitest** + React Testing Library (jsdom) for tests
 
 ## Dev
 
@@ -25,6 +26,16 @@ Or directly from this directory:
 pnpm run dev    # Next.js dev server → http://localhost:3000
 pnpm run build  # Production build
 pnpm run lint   # ESLint
+pnpm run test   # Vitest
+```
+
+## Tests
+
+Vitest with jsdom and React Testing Library. Test files sit next to the code they cover (`badge.tsx` → `badge.test.tsx`). Config is in `vitest.config.ts`.
+
+```bash
+pnpm run test              # single run
+pnpm exec vitest           # watch mode
 ```
 
 ## Structure
