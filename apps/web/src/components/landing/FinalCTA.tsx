@@ -21,7 +21,12 @@ export default function FinalCTA() {
               Book Free IELTS Assessment
             </Link>
           </Button>
-          <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">
+          <Button
+            asChild
+            variant="outline"
+            size="lg"
+            className="w-full sm:w-auto"
+          >
             <Link href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
               Chat on WhatsApp
             </Link>

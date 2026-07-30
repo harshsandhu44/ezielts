@@ -14,7 +14,10 @@ export default function Footer() {
       <div className="max-w-5xl mx-auto">
         <div className="flex flex-col md:flex-row items-start justify-between gap-8 mb-8">
           <div className="max-w-xs">
-            <Link href="/" className="font-bold text-lg tracking-tight block mb-2">
+            <Link
+              href="/"
+              className="font-bold text-lg tracking-tight block mb-2"
+            >
               EZ<span className="text-primary">IELTS</span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">

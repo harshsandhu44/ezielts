@@ -27,7 +27,7 @@ export default function Navbar() {
         "sticky top-0 z-50 transition-all duration-200",
         scrolled
           ? "bg-background/95 backdrop-blur-sm border-b border-border"
-          : "bg-transparent"
+          : "bg-transparent",
       )}
     >
       <div className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">

@@ -7,6 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 All commands use Bun as the package manager.
 
 **From repo root (Turborepo):**
+
 ```bash
 bun run dev          # Run all apps in dev mode
 bun run build        # Build all apps
@@ -17,6 +18,7 @@ bun run clean        # Clean build artifacts + node_modules
 ```
 
 **From `apps/web` directly:**
+
 ```bash
 bun run dev          # Next.js dev server
 bun run build        # Next.js production build
@@ -36,6 +38,7 @@ bun run lint         # ESLint
 - **`src/lib/utils.ts`** — `cn()` utility (clsx + tailwind-merge).
 
 **Key tech choices:**
+
 - Tailwind CSS v4 (via `@tailwindcss/postcss`) with CSS variables, base color: zinc
 - shadcn/ui with Radix primitives, icons via lucide-react
 - React Compiler enabled in `next.config.ts`

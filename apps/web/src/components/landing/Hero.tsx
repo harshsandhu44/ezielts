@@ -18,7 +18,10 @@ export default function Hero() {
         <div className="lg:grid lg:grid-cols-2 lg:gap-16 lg:items-center">
           {/* Left: text content */}
           <div className="text-center lg:text-left">
-            <Badge variant="secondary" className="mb-6 text-xs tracking-wide uppercase">
+            <Badge
+              variant="secondary"
+              className="mb-6 text-xs tracking-wide uppercase"
+            >
               Online IELTS Coaching
             </Badge>
 
@@ -29,23 +32,31 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg md:text-xl text-muted-foreground max-w-xl mx-auto lg:mx-0 mb-10 leading-relaxed">
-              Structured online IELTS coaching across all four modules — Speaking,
-              Writing, Listening, and Reading. Live sessions, personal feedback,
-              and a clear path to your target band score.
+              Structured online IELTS coaching across all four modules —
+              Speaking, Writing, Listening, and Reading. Live sessions, personal
+              feedback, and a clear path to your target band score.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 mb-8">
               <Button asChild size="lg" className="w-full sm:w-auto">
                 <Link href="#assessment">Book Free IELTS Assessment</Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">
+              <Button
+                asChild
+                variant="outline"
+                size="lg"
+                className="w-full sm:w-auto"
+              >
                 <Link href="#programs">View Programs</Link>
               </Button>
             </div>
 
             <ul className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-6 mb-6">
               {trustBullets.map((bullet) => (
-                <li key={bullet} className="flex items-center gap-1.5 text-sm text-muted-foreground">
+                <li
+                  key={bullet}
+                  className="flex items-center gap-1.5 text-sm text-muted-foreground"
+                >
                   <CheckCircle className="w-4 h-4 text-primary shrink-0" />
                   {bullet}
                 </li>

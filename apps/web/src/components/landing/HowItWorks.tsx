@@ -18,7 +18,10 @@ export default function HowItWorks() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
           {steps.map((step) => (
-            <div key={step.number} className="rounded-xl border border-border bg-background overflow-hidden">
+            <div
+              key={step.number}
+              className="rounded-xl border border-border bg-background overflow-hidden"
+            >
               <div className="relative h-48">
                 <Image
                   src={step.image}

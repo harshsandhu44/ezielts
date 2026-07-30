@@ -32,7 +32,7 @@ export default function Programs() {
               key={program.name}
               className={cn(
                 "flex flex-col",
-                program.highlight && "border-primary shadow-sm"
+                program.highlight && "border-primary shadow-sm",
               )}
             >
               <CardHeader>
